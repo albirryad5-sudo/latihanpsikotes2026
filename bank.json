@@ -4,8 +4,8 @@
 "packs": [
 {
 "id": "bca-tiu5",
-"title": "TIU 5 · Analogi gambar",
-"sub": "BCA Finance · 30 soal",
+"title": "TIU 5: Analogi gambar",
+"sub": "BCA Finance, 30 soal",
 "type": "figural",
 "time": 600,
 "items": [
@@ -284,7 +284,7 @@
 {
 "id": "bca-papi",
 "title": "PAPI Kostick",
-"sub": "BCA Finance · 90 pasang",
+"sub": "BCA Finance, 90 pasang",
 "type": "papi",
 "time": 1800,
 "items": [
@@ -923,7 +923,7 @@
 {
 "id": "bca-cbi",
 "title": "CBI (integritas kerja)",
-"sub": "BCA Finance · 140 pernyataan",
+"sub": "BCA Finance, 140 pernyataan",
 "type": "cbi",
 "time": 1500,
 "items": [
@@ -1819,7 +1819,7 @@
 {
 "id": "tiu-dasar",
 "title": "TIU verbal & numerik",
-"sub": "Latihan tambahan · 20 soal",
+"sub": "Latihan tambahan, 20 soal",
 "type": "mcq",
 "time": 900,
 "items": [
@@ -2088,7 +2088,7 @@
 {
 "id": "tkp-dasar",
 "title": "TKP (sikap kerja)",
-"sub": "Latihan tambahan · 8 soal",
+"sub": "Latihan tambahan, 8 soal",
 "type": "tkp",
 "time": 480,
 "items": [
